@@ -1,0 +1,10 @@
+NEXUS SIGNAL - PACOTE DE PROJETO (PROTOTIPO)
+
+1. Extraia este ZIP no computador.
+2. Abra seu repositorio nexus-signal no GitHub.
+3. Add file > Upload files.
+4. Envie os arquivos e pastas que estao dentro desta pasta extraida (incluindo .github).
+5. Commit changes.
+6. A aba Actions deve iniciar o build. Quando concluir, abra a execucao e baixe o artifact nexus-signal-apk.
+
+Este pacote e um prototipo de interface Android e automacao de build. Ainda nao inclui geracao de sinais reais, dados ao vivo ou estrategia validada.
